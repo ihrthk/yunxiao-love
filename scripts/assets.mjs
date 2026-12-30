@@ -35,6 +35,10 @@ mkdirSync(join(ROOT, 'public/icons'), { recursive: true });
 shoot('icon-192', icon(192, true), 192, 192, join(ROOT, 'public/icons/icon-192.png'));
 shoot('icon-512', icon(512, true), 512, 512, join(ROOT, 'public/icons/icon-512.png'));
 shoot('icon-180', icon(180, false), 180, 180, join(ROOT, 'public/icons/icon-180.png'));
+// 老浏览器和部分爬虫不看页面里的声明，只会固定来要 /favicon.ico
+shoot('icon-32', icon(32, true), 32, 32, join(tmp, 'icon-32.png'));
+execFileSync('sips', ['-z', '32', '32', join(tmp, 'icon-32.png'), '--out', join(ROOT, 'public/favicon.ico')], { stdio: 'ignore' });
+console.log('生成 public/favicon.ico');
 
 // ----------------------------------------
 // 分享图 1200×630：左边是字，右边是各个站的样子
