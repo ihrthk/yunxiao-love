@@ -51,4 +51,20 @@ export const sites = [
     // 封面：type 为 image 时当普通图片放
     cover: { type: 'image', src: 'art/rail-english.svg', alt: '高铁站台，停着一列白色的高铁' },
   },
+  {
+    // 原作者的工程车学英语游戏，fork 后部署在我们自己的域名下
+    id: 'little-builders',
+    name: 'Little Builders',
+    nameEn: '工地小镇',
+    url: '/little-builders/',
+    kind: '英语',
+    ages: '给 4 岁娃做的',
+    headline: '开工程车，把英语用起来',
+    detail: '开挖掘机挖沙、修路、给小镇居民送货，要听懂英语才能把活干完。不录音、不打分、不显示失败。',
+    tags: ['开挖掘机', '3D 小镇', '送货', '不显示失败'],
+    button: '去工地',
+    color: '#0e8577',
+    soft: '#dff4ef',
+    cover: { type: 'image', src: 'art/little-builders.webp', alt: '工地上停着黄色挖掘机、红色卡车和一辆蓝色小推土机' },
+  },
 ];
