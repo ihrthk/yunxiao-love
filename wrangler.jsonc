@@ -1,0 +1,21 @@
+// 部署到 Cloudflare：挂在 yunxiao.love 根路径（也就是首页）
+// 命令：npm run deploy  （先构建，再发布）。wrangler 必须直连，不要走代理
+{
+  "name": "yunxiao-love",
+  "compatibility_date": "2025-06-01",
+  "workers_dev": false,
+
+  // 静态文件在 dist/ 下，网址里的路径和目录结构一致，不用改写。
+  // 没有 Worker 代码：全部是现成文件，Cloudflare 直接发出去；找不到的走 404.html
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+
+  // 接管 yunxiao.love 下还没有被别的站占的路径（首页就是它）。
+  // 一笔画（/stroke-park*）和高铁英语（/rail-english*）的路由更长更具体，仍然归它们自己管
+  "routes": [{ "pattern": "yunxiao.love/*", "zone_name": "yunxiao.love" }],
+
+  "observability": { "enabled": true }
+}

@@ -1,0 +1,15 @@
+# 缓存时间：封面图和图标基本不变，让浏览器和 Cloudflare 多存一阵
+/art/*
+  Cache-Control: public, max-age=604800
+
+/icons/*
+  Cache-Control: public, max-age=2592000
+
+/favicon.svg
+  Cache-Control: public, max-age=2592000
+
+/site.webmanifest
+  Cache-Control: public, max-age=86400
+
+/og.png
+  Cache-Control: public, max-age=86400

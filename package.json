@@ -1,0 +1,13 @@
+{
+  "name": "yunxiao-love",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "云骁的小乐园：yunxiao.love 的导航站，汇总给孩子做的各个小网站（一笔画、高铁英语等）",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "assets": "node scripts/assets.mjs",
+    "preview": "node scripts/serve.mjs",
+    "deploy": "npm run build && wrangler deploy"
+  }
+}
